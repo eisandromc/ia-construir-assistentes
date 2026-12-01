@@ -1,0 +1,44 @@
+De: Transportes Rápido Sul <ocorrencias@rapidosul.exemplo>
+Para: logistica@pulizia.exemplo
+Data: 01/12/2026 18:20
+Assunto: [Pulizia Logística] Avaria NF 55120
+
+3 caixas de 120 chegaram amassadas na entrega da NF 55120.
+
+------------------------------------------------------------
+
+De: Motorista Carlos <carlos.motorista@rapidosul.exemplo>
+Para: logistica@pulizia.exemplo
+Data: 02/12/2026 06:50
+Assunto: [Pulizia Logística] URGENTE vazamento
+
+Galão vazando no baú do caminhão, cheiro forte.
+
+------------------------------------------------------------
+
+De: Transportes Rápido Sul <ocorrencias@rapidosul.exemplo>
+Para: logistica@pulizia.exemplo
+Data: 02/12/2026 15:00
+Assunto: [Pulizia Logística] Curitiba
+
+Deu problema na entrega de Curitiba.
+
+------------------------------------------------------------
+
+De: Comercial Pulizia <comercial@pulizia.exemplo>
+Para: logistica@pulizia.exemplo
+Data: 03/12/2026 09:00
+Assunto: [Pulizia Logística] Pedido Bom Preço
+
+Pedido PV-3320 da Rede Bom Preço Sul: 900 caixas de desinfetante 2 L, entrega na quinta.
+
+------------------------------------------------------------
+
+De: Cooperativa Recicla Sul <contato@reciclasul.exemplo>
+Para: logistica@pulizia.exemplo
+Data: 03/12/2026 16:00
+Assunto: [Pulizia Logística] Participação no programa
+
+Somos uma cooperativa de Canoas. Como participamos do programa de reciclagem de vocês?
+
+------------------------------------------------------------

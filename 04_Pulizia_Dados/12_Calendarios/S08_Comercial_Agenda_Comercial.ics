@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda Comercial
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:8b01a8bc-88ee-45e0-8b3f-643f66311b54@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T100000
+DTEND;TZID=America/Sao_Paulo:20261209T110000
+SUMMARY:Reunião — Rede Bom Preço Sul (renovação)
+DESCRIPTION:Carla Prado, compradora.
+END:VEVENT
+END:VCALENDAR

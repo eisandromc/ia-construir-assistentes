@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda de Entregas
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:9efc06ed-4aa3-4ddc-91c1-542328ed59a4@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261208T070000
+DTEND;TZID=America/Sao_Paulo:20261208T080000
+SUMMARY:Entrega — Atacado Central (PV-3301)
+DESCRIPTION:Ordem de chegada.
+END:VEVENT
+END:VCALENDAR

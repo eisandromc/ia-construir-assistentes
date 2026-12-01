@@ -1,0 +1,35 @@
+De: Operador Turno A <operador.a@pulizia.exemplo>
+Para: ssma@pulizia.exemplo
+Data: 01/12/2026 15:20
+Assunto: [Pulizia SSMA] Quase-acidente
+
+Escorreguei perto do tanque 4 às 15h, tinha detergente no chão. Sinalizei a área.
+
+------------------------------------------------------------
+
+De: Manutenção <manutencao@pulizia.exemplo>
+Para: ssma@pulizia.exemplo
+Data: 02/12/2026 08:00
+Assunto: [Pulizia SSMA] Solda na L2
+
+Vamos soldar o suporte da L2 amanhã às 9h, com 2 mecânicos.
+
+------------------------------------------------------------
+
+De: Manutenção <manutencao@pulizia.exemplo>
+Para: ssma@pulizia.exemplo
+Data: 02/12/2026 08:30
+Assunto: [Pulizia SSMA] Limpeza do tanque 4
+
+Limpeza interna do tanque 4 na sexta às 7h.
+
+------------------------------------------------------------
+
+De: Líder Turno B <lider.b@pulizia.exemplo>
+Para: ssma@pulizia.exemplo
+Data: 03/12/2026 21:00
+Assunto: [Pulizia SSMA] DDS de amanhã
+
+Preciso do DDS de amanhã. Não quero repetir tema.
+
+------------------------------------------------------------

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Calendário Editorial
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:d896ffcf-1091-40ec-8485-adaf97f12657@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261207T120000
+DTEND;TZID=America/Sao_Paulo:20261207T123000
+SUMMARY:Post — Dica de limpeza da semana
+DESCRIPTION:Pilar: Dicas de limpeza.
+END:VEVENT
+END:VCALENDAR

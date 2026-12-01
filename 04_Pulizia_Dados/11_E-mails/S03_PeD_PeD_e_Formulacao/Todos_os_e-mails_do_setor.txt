@@ -1,0 +1,35 @@
+De: VerdiQuímica <tecnico@verdiquimica.exemplo>
+Para: ped@pulizia.exemplo
+Data: 30/11/2026 13:00
+Assunto: [Pulizia P&D] Nota técnica VerdiSurf 30
+
+O tensoativo VerdiSurf 30, de base vegetal, manteve 95% da espuma de um LAS padrão em água dura nos testes do fornecedor. Custo 18% maior. Não há dados de estabilidade acima de 35 °C.
+
+------------------------------------------------------------
+
+De: Lia Costa <lia.costa@pulizia.exemplo>
+Para: ped@pulizia.exemplo
+Data: 01/12/2026 17:10
+Assunto: [Pulizia P&D] Anotação de teste
+
+Teste F-2026-004, amaciante Brisa versão inverno, 30 dias a 5 °C, viscosidade estável, aprovado. Lia.
+
+------------------------------------------------------------
+
+De: Paulo Nunes <paulo.nunes@pulizia.exemplo>
+Para: ped@pulizia.exemplo
+Data: 02/12/2026 09:00
+Assunto: [Pulizia P&D] Lava-louças 3x
+
+O lava-louças limão 3x separou depois de uns dias. Paulo.
+
+------------------------------------------------------------
+
+De: Gerência de Marketing <marketing@pulizia.exemplo>
+Para: ped@pulizia.exemplo
+Data: 03/12/2026 11:00
+Assunto: [Pulizia P&D] Concentrado?
+
+Já testamos algum lava-louças concentrado? Queremos lançar um 2x no ano que vem.
+
+------------------------------------------------------------

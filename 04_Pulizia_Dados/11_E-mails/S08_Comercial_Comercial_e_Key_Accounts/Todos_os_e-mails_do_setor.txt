@@ -1,0 +1,35 @@
+De: Carla Prado (Bom Preço Sul) <carla.prado@bompreco.exemplo>
+Para: comercial@pulizia.exemplo
+Data: 01/12/2026 11:00
+Assunto: [Pulizia Comercial] Reunião de renovação
+
+Confirmo nossa reunião de quarta às 10h para falar da renovação do contrato. Carla.
+
+------------------------------------------------------------
+
+De: Rafael (Key Account) <rafael.ka@pulizia.exemplo>
+Para: comercial@pulizia.exemplo
+Data: 02/12/2026 18:00
+Assunto: [Pulizia Comercial] Visita Bom Preço
+
+Visitei a Bom Preço hoje com a Carla, das compras. Falamos da ruptura do amaciante, ela ficou de mandar o pedido extra até sexta. Volto dia 15.
+
+------------------------------------------------------------
+
+De: Rafael (Key Account) <rafael.ka@pulizia.exemplo>
+Para: comercial@pulizia.exemplo
+Data: 03/12/2026 17:30
+Assunto: [Pulizia Comercial] Visita Litoral
+
+Fui na Litoral e conversamos sobre preço.
+
+------------------------------------------------------------
+
+De: Mercado Ponto Certo <compras@pontocerto.exemplo>
+Para: comercial@pulizia.exemplo
+Data: 03/12/2026 10:20
+Assunto: [Pulizia Comercial] Cotação
+
+Qual o preço do amaciante Brisa 2 L? E um pedido de 10 mil desinfetantes tem desconto?
+
+------------------------------------------------------------

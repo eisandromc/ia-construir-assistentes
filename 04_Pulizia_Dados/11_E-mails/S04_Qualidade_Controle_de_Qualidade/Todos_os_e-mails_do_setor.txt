@@ -1,0 +1,44 @@
+De: Laboratório CQ <lab@pulizia.exemplo>
+Para: qualidade@pulizia.exemplo
+Data: 01/12/2026 07:40
+Assunto: [Pulizia Qualidade] Resultado fora: DL-8841
+
+Lote DL-8841, desinfetante Lavanda, pH 8,1.
+
+------------------------------------------------------------
+
+De: Laboratório CQ <lab@pulizia.exemplo>
+Para: qualidade@pulizia.exemplo
+Data: 01/12/2026 13:15
+Assunto: [Pulizia Qualidade] Resultado fora: LL-2210
+
+Lote LL-2210, lava-louças Limão, viscosidade 650 cP.
+
+------------------------------------------------------------
+
+De: Laboratório CQ <lab@pulizia.exemplo>
+Para: qualidade@pulizia.exemplo
+Data: 02/12/2026 08:20
+Assunto: [Pulizia Qualidade] Teor de ativo baixo
+
+Desinfetante com teor de ativo de 0,8%.
+
+------------------------------------------------------------
+
+De: Inspetor Turno B <inspecao@pulizia.exemplo>
+Para: qualidade@pulizia.exemplo
+Data: 02/12/2026 19:00
+Assunto: [Pulizia Qualidade] Inspeção L2
+
+Na amostra da L2 achei 1 frasco com tampa sem lacre e 3 frascos com rótulo torto.
+
+------------------------------------------------------------
+
+De: Auditoria Rede Bom Preço Sul <auditoria@bompreco.exemplo>
+Para: qualidade@pulizia.exemplo
+Data: 03/12/2026 10:00
+Assunto: [Pulizia Qualidade] Documentos para a auditoria
+
+Para a auditoria da próxima semana, precisamos do procedimento de calibração e da data do último simulado de recall.
+
+------------------------------------------------------------

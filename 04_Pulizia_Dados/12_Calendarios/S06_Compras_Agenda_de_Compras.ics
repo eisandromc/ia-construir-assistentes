@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda de Compras
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:2f3ac8b9-0993-4a91-b1d2-548e4b4a3317@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T100000
+DTEND;TZID=America/Sao_Paulo:20261211T113000
+SUMMARY:Comitê de suprimentos
+DESCRIPTION:Aprovação de fornecedores e compras acima da alçada.
+END:VEVENT
+END:VCALENDAR

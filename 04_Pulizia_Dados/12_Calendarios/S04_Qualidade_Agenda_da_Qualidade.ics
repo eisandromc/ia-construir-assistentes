@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda da Qualidade
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:53db9592-9f21-495d-9b1b-d4d5ada9df2e@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T090000
+DTEND;TZID=America/Sao_Paulo:20261209T170000
+SUMMARY:Auditoria — Rede Bom Preço Sul
+DESCRIPTION:Auditoria de fornecedor no site de Gravataí.
+END:VEVENT
+BEGIN:VEVENT
+UID:600a5397-cc8c-4ab7-be8d-060a2dbeea81@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261216T090000
+DTEND;TZID=America/Sao_Paulo:20261216T120000
+SUMMARY:Auditoria de certificação — manutenção
+DESCRIPTION:Certificadora externa.
+END:VEVENT
+END:VCALENDAR

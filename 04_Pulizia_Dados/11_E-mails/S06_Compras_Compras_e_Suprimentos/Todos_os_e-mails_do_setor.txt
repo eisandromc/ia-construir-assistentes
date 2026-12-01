@@ -1,0 +1,62 @@
+De: Alfa Química <vendas@alfaquimica.exemplo>
+Para: compras@pulizia.exemplo
+Data: 30/11/2026 10:00
+Assunto: [Pulizia Compras] Proposta LAS 40 t
+
+Proposta para 40 toneladas de LAS: R$ 9,80/kg, entrega em 15 dias, pagamento em 60 dias. Fornecedor homologado.
+
+------------------------------------------------------------
+
+De: Beta Insumos <comercial@betainsumos.exemplo>
+Para: compras@pulizia.exemplo
+Data: 30/11/2026 11:30
+Assunto: [Pulizia Compras] Proposta LAS 40 t
+
+Proposta para 40 toneladas de LAS: R$ 9,20/kg, entrega em 35 dias, pagamento em 28 dias. Fornecedor homologado.
+
+------------------------------------------------------------
+
+De: Gama Trading <ofertas@gamatrading.exemplo>
+Para: compras@pulizia.exemplo
+Data: 30/11/2026 16:45
+Assunto: [Pulizia Compras] Proposta LAS 40 t
+
+Proposta para 40 toneladas de LAS: R$ 8,40/kg, entrega em 20 dias, pagamento em 90 dias.
+
+------------------------------------------------------------
+
+De: Delta Química <cadastro@deltaquimica.exemplo>
+Para: compras@pulizia.exemplo
+Data: 01/12/2026 09:00
+Assunto: [Pulizia Compras] Documentos para homologação
+
+Seguem nossos dados: CNPJ aberto em 2019, certidões federal e trabalhista em dia, licença ambiental vigente, FISPQ de todos os itens enviadas, questionário de ética assinado. A amostra foi entregue ontem ao laboratório.
+
+------------------------------------------------------------
+
+De: Manutenção L3 <manutencao@pulizia.exemplo>
+Para: compras@pulizia.exemplo
+Data: 01/12/2026 14:00
+Assunto: [Pulizia Compras] Requisição de luvas
+
+Preciso de 20 pares de luvas nitrílicas, R$ 600, centro de custo 3100, para a L3, até sexta.
+
+------------------------------------------------------------
+
+De: Administrativo <adm@pulizia.exemplo>
+Para: compras@pulizia.exemplo
+Data: 02/12/2026 10:10
+Assunto: [Pulizia Compras] Notebooks
+
+Quero comprar 5 notebooks para a equipe nova.
+
+------------------------------------------------------------
+
+De: PCP Gravataí <pcp@pulizia.exemplo>
+Para: compras@pulizia.exemplo
+Data: 06/12/2026 08:00
+Assunto: [Pulizia Compras] Pedidos atrasados
+
+O pedido PC-7781, 10 t de resina PET, estava prometido para o dia 3 e não chegou. O PC-7790 já está 12 dias atrasado.
+
+------------------------------------------------------------

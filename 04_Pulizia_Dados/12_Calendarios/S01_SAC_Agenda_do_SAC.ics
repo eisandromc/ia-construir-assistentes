@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda do SAC
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:88a58366-562a-49c9-b3e1-c5a585d467a3@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261205T080000
+DTEND;TZID=America/Sao_Paulo:20261205T140000
+SUMMARY:Plantão SAC — fim de semana
+DESCRIPTION:Escala de plantão do SAC.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a4b915d-d208-478a-a4cf-5df4ebc8c829@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T150000
+DTEND;TZID=America/Sao_Paulo:20261209T160000
+SUMMARY:Reunião semanal SAC + Qualidade
+DESCRIPTION:Revisão das reclamações com prioridade ALTA.
+END:VEVENT
+END:VCALENDAR

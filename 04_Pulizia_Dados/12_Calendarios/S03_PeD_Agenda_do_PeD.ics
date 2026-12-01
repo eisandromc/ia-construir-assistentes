@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda do P&D
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:bbbf0c3a-dfcf-404f-b134-dc8d4f9b529d@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T140000
+DTEND;TZID=America/Sao_Paulo:20261210T153000
+SUMMARY:Comitê de projetos P&D
+DESCRIPTION:Priorização dos projetos de 2027.
+END:VEVENT
+END:VCALENDAR

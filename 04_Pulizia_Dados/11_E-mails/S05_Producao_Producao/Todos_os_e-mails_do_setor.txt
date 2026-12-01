@@ -1,0 +1,35 @@
+De: Líder Turno A <lider.a@pulizia.exemplo>
+Para: producao.gravatai@pulizia.exemplo
+Data: 01/12/2026 14:15
+Assunto: [Pulizia Produção] Passagem L3
+
+L3, lavanda 1 L, fizemos 19.800, parou 25 min por E12, falta trocar a bobina de rótulo.
+
+------------------------------------------------------------
+
+De: Líder Turno B <lider.b@pulizia.exemplo>
+Para: producao.gravatai@pulizia.exemplo
+Data: 01/12/2026 22:35
+Assunto: [Pulizia Produção] Passagem L2
+
+A L2 rodou bem hoje.
+
+------------------------------------------------------------
+
+De: Supervisor de Produção <supervisor@pulizia.exemplo>
+Para: producao.gravatai@pulizia.exemplo
+Data: 02/12/2026 07:00
+Assunto: [Pulizia Produção] Dados do turno
+
+L3: turno planejado de 480 min, produziu por 400 min, 19.000 frascos, 18.620 bons.
+
+------------------------------------------------------------
+
+De: Manutenção <manutencao@pulizia.exemplo>
+Para: producao.gravatai@pulizia.exemplo
+Data: 02/12/2026 09:30
+Assunto: [Pulizia Produção] Troca de formato
+
+A troca de formato da L3 de 1 L para 500 ml está programada para quinta às 14h.
+
+------------------------------------------------------------

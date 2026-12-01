@@ -1,0 +1,35 @@
+De: Novo colaborador João <joao.novo@pulizia.exemplo>
+Para: rh@pulizia.exemplo
+Data: 01/12/2026 23:10
+Assunto: [Pulizia RH] Dúvidas
+
+Que horas começa o turno B? E rasgou meu uniforme, como troco?
+
+------------------------------------------------------------
+
+De: Operadora Marina <marina.op@pulizia.exemplo>
+Para: rh@pulizia.exemplo
+Data: 02/12/2026 12:00
+Assunto: [Pulizia RH] Troca de turno
+
+Quero trocar meu turno de sexta com o João. Os dois somos operadores.
+
+------------------------------------------------------------
+
+De: Operador Pedro <pedro.op@pulizia.exemplo>
+Para: rh@pulizia.exemplo
+Data: 02/12/2026 22:50
+Assunto: [Pulizia RH] Posso pegar o turno A?
+
+Saio do turno B às 22h40. Posso pegar o turno A amanhã?
+
+------------------------------------------------------------
+
+De: Líder Turno C <lider.c@pulizia.exemplo>
+Para: rh@pulizia.exemplo
+Data: 03/12/2026 06:10
+Assunto: [Pulizia RH] Treinamentos do time
+
+Meu time tem 5 operadores de produção e 1 de empilhadeira. Quais treinamentos precisam e quando tem turma?
+
+------------------------------------------------------------

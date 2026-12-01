@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Prazos Regulatórios
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:0c630dd2-a715-478e-9bbf-85050086bc4a@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T100000
+DTEND;TZID=America/Sao_Paulo:20261210T110000
+SUMMARY:Reunião de rótulos — lançamento Eco
+DESCRIPTION:Revisão final das artes da linha Eco.
+END:VEVENT
+END:VCALENDAR

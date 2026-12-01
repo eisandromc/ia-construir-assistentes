@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pulizia Home Care (ficticio)//Workshop//PT
+X-WR-CALNAME:Agenda Pulizia Pro
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:6d10a383-88f5-421e-ab28-b734d3992069@pulizia.exemplo
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Sao_Paulo:20261208T100000
+DTEND;TZID=America/Sao_Paulo:20261208T113000
+SUMMARY:Visita técnica — Hotel Central
+DESCRIPTION:Revisão de protocolo.
+END:VEVENT
+END:VCALENDAR
